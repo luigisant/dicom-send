@@ -1,0 +1,82 @@
+# Archivos DICOM temporales
+tmp_img_avi/
+*.dcm
+
+# Archivos de entrada (multimedia)
+img_avi/*.avi
+img_avi/*.bmp
+img_avi/*.jpg
+img_avi/*.jpeg
+img_avi/*.JPG
+img_avi/*.JPEG
+img_avi/*.BMP
+img_avi/*.AVI
+
+# Mantener las carpetas pero no su contenido
+!img_avi/.gitkeep
+!tmp_img_avi/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# IPython
+profile_default/
+ipython_config.py
+
+# PyCharm
+.idea/
+
+# VSCode
+.vscode/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Logs
+*.log
+
+# Backup files
+*~
+*.bak
+*.swp
+*.swo
